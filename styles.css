@@ -1,0 +1,345 @@
+/* Industrial Sage Design System */
+:root {
+    --pl-sage: #45624E;
+    /* Industrial Green */
+    --pl-sage-light: #F0F4F1;
+    /* Light Background */
+    --pl-steel: #4A5568;
+    /* Professional Gray */
+    --pl-steel-light: #E2E8F0;
+    /* Lighter Gray */
+    --pl-sand: #F7FAFC;
+    /* Off-white */
+    --pl-copper: #D68910;
+    /* Technical Accent */
+    --pl-copper-dark: #B3710D;
+    --pl-dark: #1A202C;
+    /* Deep Text/Background */
+    --text-main: #2D3748;
+    --text-muted: #718096;
+    --radius: 8px;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--pl-sand);
+    color: var(--text-main);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    color: var(--pl-dark);
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* Blueprint Background */
+.bg-blueprint {
+    position: fixed;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(69, 98, 78, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(69, 98, 78, 0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: -1;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid var(--pl-sage-light);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--pl-sage);
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    width: 32px;
+    height: 32px;
+    background: var(--pl-sage);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 20V9l4-2 4 2 4-2 4 2 4-2v11'/%3E%3Cpath d='M2 20h20'/%3E%3Cpath d='M10 20V14'/%3E%3Cpath d='M14 20V14'/%3E%3C/svg%3E") no-repeat center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--pl-sage);
+}
+
+/* Hero */
+.hero {
+    padding: 180px 0 120px;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    background: var(--pl-sage-light);
+    color: var(--pl-sage);
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+
+.hero-illustration {
+    position: relative;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--pl-steel-light);
+}
+
+/* Technical Cards */
+.section-header {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.technical-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.tech-card {
+    background: white;
+    padding: 40px;
+    border-radius: var(--radius);
+    border-bottom: 4px solid var(--pl-sage-light);
+    transition: var(--transition);
+    position: relative;
+}
+
+.tech-card:hover {
+    transform: translateY(-10px);
+    border-bottom-color: var(--pl-sage);
+    box-shadow: var(--shadow);
+}
+
+.tech-card i {
+    font-size: 2rem;
+    color: var(--pl-copper);
+    margin-bottom: 25px;
+}
+
+/* Case Study Blocks */
+.case-study {
+    margin: 100px 0;
+    background: white;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.case-info {
+    padding: 80px;
+}
+
+.case-viz {
+    background: var(--pl-sage-light);
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Matrices & Tables */
+.table-container {
+    overflow-x: auto;
+    margin: 40px 0;
+    border-radius: var(--radius);
+    border: 1px solid var(--pl-steel-light);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: var(--pl-sage);
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--pl-sage-light);
+    font-size: 0.95rem;
+}
+
+/* Relational Codes (A, E, I, O, U, X) */
+.rel-tag {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    border-radius: 50%;
+    font-weight: 900;
+    font-size: 0.9rem;
+    margin-right: 10px;
+}
+
+.rel-a {
+    background: #E53E3E;
+    color: white;
+}
+
+.rel-e {
+    background: #ED8936;
+    color: white;
+}
+
+.rel-i {
+    background: #ECC94B;
+    color: black;
+}
+
+.rel-o {
+    background: #48BB78;
+    color: white;
+}
+
+.rel-u {
+    background: #E2E8F0;
+    color: #718096;
+}
+
+.rel-x {
+    background: #1A202C;
+    color: white;
+}
+
+/* Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: var(--transition);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Footer */
+footer {
+    background: var(--pl-dark);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.footer-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.footer-brand span {
+    color: var(--pl-sage);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+
+    .hero,
+    .case-study {
+        grid-template-columns: 1fr;
+    }
+
+    .technical-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .case-info {
+        padding: 40px;
+    }
+}

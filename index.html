@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingeniería de Plantas Industriales | Diseño, Localización y Layout</title>
+    <meta name="description"
+        content="Portafolio profesional de diseño de planta. Optimización de procesos industriales, dimensionamiento de instalaciones y estrategias de localización logística.">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="bg-blueprint"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="brand">
+                <div class="brand-icon"></div>
+                PLANT<span>ENGINEERING</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#caracterizacion">Caracterización</a></li>
+                <li><a href="#localizacion">Localización</a></li>
+                <li><a href="#dimensionamiento">Dimensionamiento</a></li>
+                <li><a href="#distribucion">Distribución SLP</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero container">
+        <div class="hero-text">
+            <span class="hero-tag">Optimización Industrial</span>
+            <h1>Ingeniería y Diseño de Sistemas de Producción</h1>
+            <p>Modelado sistemático de plantas industriales mediante metodologías de flujo de materiales, diseño de
+                layout y análisis de localización estratégica para maximizar el throughput y la eficiencia logística.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong>Characterization</strong>
+                    <span>BPMN 2.0 Logic</span>
+                </div>
+                <div class="stat-item">
+                    <strong>Optimization</strong>
+                    <span>SLP Layout Design</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-illustration">
+            <svg viewBox="0 0 400 300" class="svg-plunta">
+                <rect x="50" y="50" width="300" height="200" rx="10" fill="#F0F4F1" stroke="#45624E" stroke-width="2" />
+                <path d="M50 150h300M150 50v200M250 50v200" stroke="#CBD5E0" stroke-dasharray="5,5" />
+                <circle cx="100" cy="100" r="10" fill="#D68910" />
+                <text x="70" y="80" font-family="Inter" font-size="10" font-weight="700">Zone A: Inbound</text>
+                <path d="M110 100h80" stroke="#45624E" stroke-width="2" marker-end="url(#arrow)" />
+            </svg>
+        </div>
+    </header>
+
+    <section id="metodologia" class="section container">
+        <div class="section-header">
+            <h2>Fundamentos del Diseño Técnico</h2>
+            <p>El diseño de una planta industrial requiere una integración multidisciplinaria de flujos de materiales,
+                capacidades de maquinaria y requisitos normativos.</p>
+        </div>
+        <div class="technical-grid">
+            <div class="tech-card reveal">
+                <i class="fas fa-project-diagram"></i>
+                <h3>Modelado BPMN</h3>
+                <p>Mapeo sistemático de procesos para identificar puntos críticos, cuellos de botella y secuencias de
+                    valor agregado en la línea de producción.</p>
+            </div>
+            <div class="tech-card reveal">
+                <i class="fas fa-ruler-combined"></i>
+                <h3>Dimensionamiento</h3>
+                <p>Cálculo de requerimientos de espacio basados en volúmenes de producción, stock de seguridad y
+                    ergonomía del operario.</p>
+            </div>
+            <div class="tech-card reveal">
+                <i class="fas fa-map-marked-alt"></i>
+                <h3>Localización</h3>
+                <p>Análisis cuantitativo de factores ponderados para la selección del nodo geográfico óptimo basado en
+                    infraestructura y mercados.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 1: Cacao -->
+    <section id="caracterizacion" class="case-study">
+        <div class="case-info reveal">
+            <span class="hero-tag">Caso de Estudio 01</span>
+            <h2>Procesamiento Industrial de Cacao</h2>
+            <p>Caracterización de la línea de producción para la obtención de cacao en polvo de alta pureza.</p>
+
+            <h3>Atributos Técnicos del Producto</h3>
+            <ul class="tech-list">
+                <li><strong>Textura:</strong> Pulverización fina para solubilidad instantánea.</li>
+                <li><strong>Color:</strong> Marrón oscuro profundo (escala de tostado controlado).</li>
+                <li><strong>Funcionalidad:</strong> Base alimentaria para industria de panificación y bebidas.</li>
+            </ul>
+
+            <div class="technical-table">
+                <h3>Secuencia de Proceso (BPMN)</h3>
+                <div class="flow-container">
+                    <div class="flow-step">Fermentación</div>
+                    <div class="flow-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+                    <div class="flow-step">Secado</div>
+                    <div class="flow-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+                    <div class="flow-step">Tostado</div>
+                    <div class="flow-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
+                    <div class="flow-step">Molienda</div>
+                </div>
+            </div>
+        </div>
+        <div class="case-viz">
+            <div class="stats-box">
+                <div class="stat">
+                    <strong>12</strong>
+                    <span>Máquinas Requeridas</span>
+                </div>
+                <div class="stat">
+                    <strong>4000</strong>
+                    <span>Unidades / Turno</span>
+                </div>
+                <div class="stat">
+                    <strong>80%</strong>
+                    <span>Eficacia Real</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Localization -->
+    <section id="localizacion" class="section container">
+        <div class="section-header">
+            <h2>Localización Estratégica</h2>
+            <p>Selección técnica del terreno mediante el Método de Factores Ponderados.</p>
+        </div>
+
+        <div class="table-container reveal">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Criterio de Evaluación</th>
+                        <th>Peso %</th>
+                        <th>Calificación (1-10)</th>
+                        <th>Resultado Ponderado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Proximidad a Mercados</td>
+                        <td>20%</td>
+                        <td>7</td>
+                        <td>1.4</td>
+                    </tr>
+                    <tr>
+                        <td>Infraestructura Vial (Logística)</td>
+                        <td>20%</td>
+                        <td>8</td>
+                        <td>1.6</td>
+                    </tr>
+                    <tr>
+                        <td>Disponibilidad de Servicios</td>
+                        <td>25%</td>
+                        <td>8</td>
+                        <td>2.0</td>
+                    </tr>
+                    <tr>
+                        <td>Mano de Obra Calificada</td>
+                        <td>15%</td>
+                        <td>9</td>
+                        <td>1.35</td>
+                    </tr>
+                    <tr>
+                        <td>Costos de Suelo Industrial</td>
+                        <td>20%</td>
+                        <td>7</td>
+                        <td>1.4</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="3">Puntuación Técnica Final</th>
+                        <th>7.75 / 10</th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <div class="localization-analysis">
+            <div class="analysis-card">
+                <h4>Sede Seleccionada: Mosquera, Cundinamarca</h4>
+                <p>Elegida por su ubicación estratégica en la zona franca de occidente, garantizando conectividad con
+                    nodos logísticos nacionales y acceso a una población creciente con poder adquisitivo medio-alto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study 2: Avocado Oil -->
+    <section id="dimensionamiento" class="section bg-warm">
+        <div class="container">
+            <div class="section-header">
+                <span class="hero-tag">Caso de Estudio 02</span>
+                <h2>Ingeniería de Extracción: Aceite de Aguacate</h2>
+                <p>Dimensionamiento de instalaciones y diseño de flujos de materiales pesados.</p>
+            </div>
+
+            <div class="grid-2-cols">
+                <div class="tech-content reveal">
+                    <h3>Parámetros de Diseño</h3>
+                    <p>Producción proyectada de **408 litros diarios** (2.856 litros semanales). Relación de conversión
+                        técnica: **21.7 kg de fruto por 1 litro de aceite**.</p>
+
+                    <div class="logic-box">
+                        <h4>Ingeniería de Almacenamiento</h4>
+                        <p>Uso de estibas bajo norma **ISO 3394** (1.20 x 1.20m). Capacidad de apilamiento de 7 niveles
+                            con canastillas de 20kg.</p>
+                        <ul class="calc-list">
+                            <li>Requerimiento de materia prima: 5.917 kg/día.</li>
+                            <li>Unidades de transporte: 8.45 estibas diarias.</li>
+                            <li>Stock de Seguridad (7 días): **59.2 estibas**.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tech-content reveal">
+                    <h3>Requerimientos de Espacio (Método Guerchet)</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Estación de Trabajo</th>
+                                    <th>Maquinaria / Equipo</th>
+                                    <th>Área (m²)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Lavado e Impurezas</td>
+                                    <td>Lavadora Industrial (1.5x1.9)</td>
+                                    <td>5.0</td>
+                                </tr>
+                                <tr>
+                                    <td>Despulpado Tostado</td>
+                                    <td>Despulpadora Inox 304</td>
+                                    <td>4.0</td>
+                                </tr>
+                                <tr>
+                                    <td>Termobatido (Células)</td>
+                                    <td>Batidora Térmica (4h ciclo)</td>
+                                    <td>3.5</td>
+                                </tr>
+                                <tr>
+                                    <td>Pasteurización</td>
+                                    <td>Cuarto Frío (Baja 40° a 5°)</td>
+                                    <td>12.0</td>
+                                </tr>
+                                <tr>
+                                    <td>Prensado y Vacío</td>
+                                    <td>Prensa Hidráulica 650kg</td>
+                                    <td>6.0</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLP Layout Section -->
+    <section id="distribucion" class="section container">
+        <div class="section-header">
+            <h2>Planeación Sistemática de la Distribución (SLP)</h2>
+            <p>Optimización del layout mediante el análisis de proximidad y afinidad de procesos.</p>
+        </div>
+
+        <div class="slp-container">
+            <div class="relational-chart">
+                <h3>Diagrama de Relaciones de Actividad</h3>
+                <div class="slp-legend">
+                    <span class="rel-tag rel-a">A</span> Absolutamente Necesario
+                    <span class="rel-tag rel-e">E</span> Especialmente Importante
+                    <span class="rel-tag rel-i">I</span> Importante
+                    <span class="rel-tag rel-o">O</span> Importancia Ordinaria
+                    <span class="rel-tag rel-u">U</span> No Importante
+                    <span class="rel-tag rel-x">X</span> Indeseable
+                </div>
+
+                <div class="slp-matrix reveal">
+                    <table>
+                        <tr>
+                            <td>Recepcion MP</td>
+                            <td class="rel-a">A</td>
+                            <td>Almacen MP</td>
+                            <td class="rel-e">E</td>
+                            <td>Produccion</td>
+                        </tr>
+                        <tr>
+                            <td>Produccion</td>
+                            <td class="rel-a">A</td>
+                            <td>Almacen PT</td>
+                            <td class="rel-i">I</td>
+                            <td>Servicios</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="legal-framework reveal">
+                <h3>Marco Normativo de Diseño</h3>
+                <p>Implementación rigurosa de la **Resolución 2400 de 1979**:</p>
+                <ul>
+                    <li><strong>Art. 91:</strong> Distribución lógica con separación de áreas limpias y sucias.</li>
+                    <li><strong>Art. 92:</strong> Especificación de pisos impermeables y antideslizantes.</li>
+                    <li><strong>Art. 93:</strong> Demarcación de pasillos de flujo seguro para montacargas.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-brand">PLANT<span>ENGINEERING</span></div>
+            <p>&copy; 2025 Ingenieria de Diseño y Consultoría Industrial. Especializado en Optimización de Flujos y
+                Layout Plant.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
